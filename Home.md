@@ -1,6 +1,8 @@
 # Nomenclature des composants de l'IHM
 
 1. préciser le type
+
+***
  textBox : tb
  listBox : lb
  label : lbl
